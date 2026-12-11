@@ -4,6 +4,8 @@ Search a list of notes by meaning instead of keywords. The model runs in your br
 
 **Live demo:** https://hafiz-aqib-akhtar.netlify.app/ai/semantic-search/
 
+![Cover](cover.png)
+
 ![Screenshot](screenshot.png)
 
 **Model:** Xenova/all-MiniLM-L6-v2 (sentence embeddings)
